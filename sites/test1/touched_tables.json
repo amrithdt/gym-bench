@@ -1,18 +1,7 @@
 [
-    "tabInstalled Application",
-    "tabGym",
-    "tabTag",
-    "tabSingles",
-    "tabDocType Action",
-    "tabGym Trainer",
-    "tabDocField",
-    "tabGym Membership",
-    "tabDocType",
     "tabRoute History",
-    "tabTag Link",
-    "tabInstalled",
-    "tabDocPerm",
+    "tabInstalled Application",
     "tabRoute",
-    "tabDocType Link",
-    "tabDocType State"
+    "tabInstalled",
+    "tabSingles"
 ]

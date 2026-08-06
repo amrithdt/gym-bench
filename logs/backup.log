@@ -69,3 +69,83 @@ Backup Summary for test1 at 2026-08-04 12:00:02.875051
 Config  : ./test1/private/backups/20260804_120002-test1-site_config_backup.json 116.0B
 Database: ./test1/private/backups/20260804_120002-test1-database.sql.gz         315.4KiB
 Backup for Site test1 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_f28a90346847e1c8 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _f28a90346847e1c8 | /usr/bin/gzip >> ./mysite.local/private/backups/20260804_180002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-08-04 18:00:02.326510
+Config  : ./mysite.local/private/backups/20260804_180002-mysite_local-site_config_backup.json 94.0B
+Database: ./mysite.local/private/backups/20260804_180002-mysite_local-database.sql.gz         220.3KiB
+Backup for Site mysite.local has been successfully completed
+File ./test1/private/backups/20260803_180001-test1-database.sql.gz is older than 23 hours
+File ./test1/private/backups/20260804_120002-test1-site_config_backup.json is recent
+File ./test1/private/backups/20260803_180001-test1-site_config_backup.json is older than 23 hours
+File ./test1/private/backups/20260804_120002-test1-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_0fca6272120f8c37 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0fca6272120f8c37 | /usr/bin/gzip >> ./test1/private/backups/20260804_180002-test1-database.sql.gz
+
+Backup Summary for test1 at 2026-08-04 18:00:02.606790
+Config  : ./test1/private/backups/20260804_180002-test1-site_config_backup.json 116.0B
+Database: ./test1/private/backups/20260804_180002-test1-database.sql.gz         327.7KiB
+Backup for Site test1 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_f28a90346847e1c8 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _f28a90346847e1c8 | /usr/bin/gzip >> ./mysite.local/private/backups/20260805_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-08-05 12:00:02.679232
+Config  : ./mysite.local/private/backups/20260805_120002-mysite_local-site_config_backup.json 94.0B
+Database: ./mysite.local/private/backups/20260805_120002-mysite_local-database.sql.gz         220.3KiB
+Backup for Site mysite.local has been successfully completed
+File ./test1/private/backups/20260804_180002-test1-site_config_backup.json is recent
+File ./test1/private/backups/20260804_120002-test1-site_config_backup.json is older than 23 hours
+File ./test1/private/backups/20260804_120002-test1-database.sql.gz is older than 23 hours
+File ./test1/private/backups/20260804_180002-test1-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_0fca6272120f8c37 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0fca6272120f8c37 | /usr/bin/gzip >> ./test1/private/backups/20260805_120002-test1-database.sql.gz
+
+Backup Summary for test1 at 2026-08-05 12:00:02.974504
+Config  : ./test1/private/backups/20260805_120002-test1-site_config_backup.json 116.0B
+Database: ./test1/private/backups/20260805_120002-test1-database.sql.gz         330.9KiB
+Backup for Site test1 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_f28a90346847e1c8 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _f28a90346847e1c8 | /usr/bin/gzip >> ./mysite.local/private/backups/20260805_180001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-08-05 18:00:01.792237
+Config  : ./mysite.local/private/backups/20260805_180001-mysite_local-site_config_backup.json 94.0B
+Database: ./mysite.local/private/backups/20260805_180001-mysite_local-database.sql.gz         220.3KiB
+Backup for Site mysite.local has been successfully completed
+File ./test1/private/backups/20260804_180002-test1-site_config_backup.json is older than 23 hours
+File ./test1/private/backups/20260805_120002-test1-site_config_backup.json is recent
+File ./test1/private/backups/20260805_120002-test1-database.sql.gz is recent
+File ./test1/private/backups/20260804_180002-test1-database.sql.gz is older than 23 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_0fca6272120f8c37 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0fca6272120f8c37 | /usr/bin/gzip >> ./test1/private/backups/20260805_180001-test1-database.sql.gz
+
+Backup Summary for test1 at 2026-08-05 18:00:02.066666
+Config  : ./test1/private/backups/20260805_180001-test1-site_config_backup.json 116.0B
+Database: ./test1/private/backups/20260805_180001-test1-database.sql.gz         360.7KiB
+Backup for Site test1 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_f28a90346847e1c8 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _f28a90346847e1c8 | /usr/bin/gzip >> ./mysite.local/private/backups/20260806_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-08-06 12:00:02.222659
+Config  : ./mysite.local/private/backups/20260806_120001-mysite_local-site_config_backup.json 94.0B
+Database: ./mysite.local/private/backups/20260806_120001-mysite_local-database.sql.gz         220.3KiB
+Backup for Site mysite.local has been successfully completed
+File ./test1/private/backups/20260805_180001-test1-site_config_backup.json is recent
+File ./test1/private/backups/20260805_120002-test1-site_config_backup.json is older than 23 hours
+File ./test1/private/backups/20260805_120002-test1-database.sql.gz is older than 23 hours
+File ./test1/private/backups/20260805_180001-test1-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_0fca6272120f8c37 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0fca6272120f8c37 | /usr/bin/gzip >> ./test1/private/backups/20260806_120002-test1-database.sql.gz
+
+Backup Summary for test1 at 2026-08-06 12:00:02.542413
+Config  : ./test1/private/backups/20260806_120002-test1-site_config_backup.json 116.0B
+Database: ./test1/private/backups/20260806_120002-test1-database.sql.gz         365.2KiB
+Backup for Site test1 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_f28a90346847e1c8 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _f28a90346847e1c8 | /usr/bin/gzip >> ./mysite.local/private/backups/20260806_180001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-08-06 18:00:01.819764
+Config  : ./mysite.local/private/backups/20260806_180001-mysite_local-site_config_backup.json 94.0B
+Database: ./mysite.local/private/backups/20260806_180001-mysite_local-database.sql.gz         220.3KiB
+Backup for Site mysite.local has been successfully completed
+File ./test1/private/backups/20260805_180001-test1-site_config_backup.json is older than 23 hours
+File ./test1/private/backups/20260806_120002-test1-site_config_backup.json is recent
+File ./test1/private/backups/20260806_120002-test1-database.sql.gz is recent
+File ./test1/private/backups/20260805_180001-test1-database.sql.gz is older than 23 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_0fca6272120f8c37 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0fca6272120f8c37 | /usr/bin/gzip >> ./test1/private/backups/20260806_180001-test1-database.sql.gz
+
+Backup Summary for test1 at 2026-08-06 18:00:02.105774
+Config  : ./test1/private/backups/20260806_180001-test1-site_config_backup.json 116.0B
+Database: ./test1/private/backups/20260806_180001-test1-database.sql.gz         379.9KiB
+Backup for Site test1 has been successfully completed
