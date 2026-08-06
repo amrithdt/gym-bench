@@ -1,0 +1,56 @@
+2026-08-03 11:32:41,275 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Gym Membership Type', 'cmd': 'frappe.desk.doctype.list_view_settings.list_view_settings.get_default_listview_fields'}
+2026-08-03 11:46:01,397 ERROR frappe Error while inserting deferred Error Log record: Error Log tadpnn2qfi: 'Title' ([Errno 2] No such file or directory: '/home/amritbharti/Amrit/gym-bench/apps/gym_management/gym_management/gym_management/doctype/gym_membership_type/gym_membership_type.json') will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-04 11:01:34,349 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'txt': '', 'doctype': 'Gym Member', 'ignore_user_permissions': '0', 'reference_doctype': 'Gym Membership', 'page_length': '10', 'cmd': 'frappe.desk.search.search_link'}
+2026-08-04 11:11:51,802 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'txt': '', 'doctype': 'Gym Member', 'ignore_user_permissions': '0', 'reference_doctype': 'Gym Membership', 'page_length': '10', 'cmd': 'frappe.desk.search.search_link'}
+2026-08-04 11:11:55,977 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'txt': '', 'doctype': 'Gym Member', 'ignore_user_permissions': '0', 'reference_doctype': 'Gym Membership', 'page_length': '10', 'cmd': 'frappe.desk.search.search_link'}
+2026-08-04 11:13:40,678 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'txt': '', 'doctype': 'Gym Member', 'ignore_user_permissions': '0', 'reference_doctype': 'Gym Membership', 'page_length': '10', 'cmd': 'frappe.desk.search.search_link'}
+2026-08-04 11:14:00,746 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'txt': '', 'doctype': 'Gym Member', 'ignore_user_permissions': '0', 'reference_doctype': 'Gym Membership', 'page_length': '10', 'cmd': 'frappe.desk.search.search_link'}
+2026-08-04 12:13:57,553 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Gym workout Plan Excercise', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-04 12:14:19,163 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Gym workout Excercise', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-04 12:15:11,177 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Gym workout Excercise', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-04 12:15:26,098 ERROR frappe Error while inserting deferred Error Log record: Error Log q9s2ran32a: 'Title' (Module import failed for Gym workout Plan Excercise, the DocType you're trying to open might be deleted.
+Error: No module named 'gym_management.gym_management.doctype.gym_workout_plan_excercise.gym_workout_plan_excercise') will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-04 12:15:26,099 ERROR frappe Error while inserting deferred Error Log record: Error Log q9sbe0u60a: 'Title' (Module import failed for Gym workout Excercise, the DocType you're trying to open might be deleted.
+Error: No module named 'gym_management.gym_management.doctype.gym_workout_excercise.gym_workout_excercise') will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-04 12:15:26,101 ERROR frappe Error while inserting deferred Error Log record: Error Log q9tcua0f38: 'Title' (Module import failed for Gym workout Excercise, the DocType you're trying to open might be deleted.
+Error: No module named 'gym_management.gym_management.doctype.gym_workout_excercise.gym_workout_excercise') will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-04 14:12:16,321 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Gym Process Sheet', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-04 14:12:22,148 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Gym Process Sheet', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-04 14:15:43,605 ERROR frappe Error while inserting deferred Error Log record: Error Log 0pc1dlvbhn: 'Title' (Module import failed for Gym Process Sheet, the DocType you're trying to open might be deleted.
+Error: No module named 'gym_management.gym_management.doctype.gym_process_sheet.gym_process_sheet') will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-04 14:15:43,607 ERROR frappe Error while inserting deferred Error Log record: Error Log 0pcuous398: 'Title' (Module import failed for Gym Process Sheet, the DocType you're trying to open might be deleted.
+Error: No module named 'gym_management.gym_management.doctype.gym_process_sheet.gym_process_sheet') will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
