@@ -2460,3 +2460,33 @@ alter table `tabGym workout plan` add column if not exists parent varchar(140)
 alter table `tabGym workout plan` add column if not exists parenttype varchar(140)
 2026-08-06 17:38:38,237 WARNING database DDL Query made to DB:
 alter table `tabGym workout plan` add column if not exists parentfield varchar(140)
+2026-08-07 13:10:41,034 WARNING database DDL Query made to DB:
+create table `tabGym Workout Plan` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-08-07 15:17:45,613 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym Workout Plan` ADD COLUMN `plan_name` varchar(140), ADD COLUMN `level` varchar(140), ADD COLUMN `description` text
+2026-08-07 15:38:17,135 WARNING database DDL Query made to DB:
+alter table `tabGym workout Excercise` add column if not exists parent varchar(140)
+2026-08-07 15:38:17,151 WARNING database DDL Query made to DB:
+alter table `tabGym workout Excercise` add column if not exists parenttype varchar(140)
+2026-08-07 15:38:17,168 WARNING database DDL Query made to DB:
+alter table `tabGym workout Excercise` add column if not exists parentfield varchar(140)
+2026-08-07 15:38:17,261 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym workout Excercise` ADD COLUMN `excercise` varchar(140)
+2026-08-07 15:38:55,491 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym Workout Plan` ADD COLUMN `published` int(1) not null default 0
