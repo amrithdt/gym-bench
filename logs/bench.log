@@ -213,3 +213,4 @@
 2026-08-07 10:05:32,750 INFO /usr/local/bin/bench watch
 2026-08-07 10:05:32,756 INFO /usr/local/bin/bench socketio
 2026-08-07 10:05:32,763 INFO /usr/local/bin/bench worker
+2026-08-07 12:00:01,135 INFO /usr/local/bin/bench --verbose --site all backup
