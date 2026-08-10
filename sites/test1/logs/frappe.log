@@ -54,3 +54,6 @@ Form Dict: {}
 Error: No module named 'gym_management.gym_management.doctype.gym_process_sheet.gym_process_sheet') will get truncated, as max characters allowed is 140
 Site: test1
 Form Dict: {}
+2026-08-10 16:01:10,942 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'doctype': 'Excercise Done', 'cmd': 'frappe.desk.form.load.getdoctype'}
