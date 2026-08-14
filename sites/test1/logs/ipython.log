@@ -1,0 +1,140 @@
+2026-08-11 17:45:06,534 INFO ipython === bench console session ===
+2026-08-11 17:45:06,534 INFO ipython import frappe
+user = frappe.get_doc("User", "Administrator")
+user.append("roles", {"role": "System Manager"})
+user.save(ignore_permissions=True)
+frappe.db.commit()
+exit()
+2026-08-11 17:45:06,534 INFO ipython === session end ===
+2026-08-11 17:51:46,575 INFO ipython === bench console session ===
+2026-08-11 17:51:46,575 INFO ipython import frappe
+
+# Check current roles
+user = frappe.get_doc("User", "Administrator")
+print([r.role for r in user.roles])
+
+# Force add all critical roles back
+for role in ["System Manager", "Administrator"]:
+    if not frappe.db.exists("Has Role", {"parent": "Administrator", "role": role}):
+        frappe.get_doc({
+            "doctype": "Has Role",
+            "parent": "Administrator",
+            "parenttype": "User",
+            "parentfield": "roles",
+            "role": role
+        }).insert(ignore_permissions=True)
+
+frappe.db.commit()
+exit()
+2026-08-11 17:51:46,575 INFO ipython === session end ===
+2026-08-11 17:59:28,371 INFO ipython === bench console session ===
+2026-08-11 17:59:28,371 INFO ipython import frappe
+
+new_admin = frappe.get_doc({
+    "doctype": "User",
+    "email": "emergency@admin.test",
+    "first_name": "Emergency",
+    "last_name": "Admin",
+    "user_type": "System User",
+    "enabled": 1,
+    "send_welcome_email": 0,
+    "roles": [{"role": "System Manager"}, {"role": "Administrator"}]
+})
+new_admin.insert(ignore_permissions=True)
+frappe.db.commit()
+exit()
+2026-08-11 17:59:28,372 INFO ipython import frappe
+
+new_admin = frappe.get_doc({
+    "doctype": "User",
+    "email": "emergency@admin.test",
+    "first_name": "Emergency",
+    "last_name": "Admin",
+    "user_type": "System User",
+    "enabled": 1,
+    "send_welcome_email": 0,
+    "roles": [{"role": "System Manager"}, {"role": "Administrator"}]
+})
+new_admin.insert(ignore_permissions=True)
+frappe.db.commit()
+exit()
+2026-08-11 17:59:28,372 INFO ipython import frappe
+
+new_admin = frappe.get_doc({
+    "doctype": "User",
+    "email": "emergency@admin.test",
+    "first_name": "Emergency",
+    "last_name": "Admin",
+    "user_type": "System User",
+    "enabled": 1,
+    "send_welcome_email": 0,
+    "roles": [{"role": "System Manager"}, {"role": "Administrator"}]
+})
+new_admin.insert(ignore_permissions=True)
+frappe.db.commit()
+exit()
+2026-08-11 17:59:28,372 INFO ipython === session end ===
+2026-08-11 18:02:53,978 INFO ipython === bench console session ===
+2026-08-11 18:02:53,978 INFO ipython user = frappe.get_doc("User", "Administrator")
+print("Default Workspace:", user.default_workspace)
+user.default_workspace = None
+user.save(ignore_permissions=True)
+frappe.db.commit()
+exit()
+2026-08-11 18:02:53,978 INFO ipython === session end ===
+2026-08-11 18:10:50,485 INFO ipython === bench console session ===
+2026-08-11 18:10:50,485 INFO ipython user = frappe.get_doc("User", "Administrator")
+print("Enabled:", user.enabled)
+print("User Type:", user.user_type)
+print("Roles:", [r.role for r in user.roles])
+2026-08-11 18:10:50,485 INFO ipython user = frappe.get_doc("User", "Administrator")
+print("Enabled:", user.enabled)
+print("User Type:", user.user_type)
+print("Roles:", [r.role for r in user.roles])
+2026-08-11 18:10:50,486 INFO ipython user = frappe.get_doc("User", "Administrator")
+2026-08-11 18:10:50,486 INFO ipython user.user_type = "System User"
+2026-08-11 18:10:50,486 INFO ipython user.append("roles", {"role": "System Manager"})
+2026-08-11 18:10:50,486 INFO ipython user.append("roles", {"role": "Administrator"})
+2026-08-11 18:10:50,486 INFO ipython user.save(ignore_permissions=True)
+2026-08-11 18:10:50,486 INFO ipython frappe.db.commit()
+2026-08-11 18:10:50,486 INFO ipython user = frappe.get_doc("User", "Administrator")
+print("User Type:", user.user_type)
+print("Roles:", [r.role for r in user.roles])
+2026-08-11 18:10:50,486 INFO ipython user = frappe.get_doc("User", "Administrator")
+python
+user.user_type = "System User"
+python
+user.append("roles", {"role": "System Manager"})
+python
+user.append("roles", {"role": "Administrator"})
+python
+user.save(ignore_permissions=True)
+python
+frappe.db.commit()
+2026-08-11 18:10:50,486 INFO ipython user = frappe.get_doc("User", "Administrator")
+user.user_type = "System User"
+user.append("roles", {"role": "System Manager"})
+user.append("roles", {"role": "Administrator"})
+user.save(ignore_permissions=True)
+frappe.db.commit()
+2026-08-11 18:10:50,486 INFO ipython user = frappe.get_doc("User", "Administrator")
+print("User Type:", user.user_type)
+print("Roles:", [r.role for r in user.roles])
+2026-08-11 18:10:50,486 INFO ipython === session end ===
+2026-08-11 18:11:28,726 INFO ipython === bench console session ===
+2026-08-11 18:11:28,726 INFO ipython bench restart
+2026-08-11 18:11:28,731 INFO ipython === session end ===
+2026-08-12 10:12:29,573 INFO ipython === bench console session ===
+2026-08-12 10:12:29,578 INFO ipython user= frappe.new_doc('User')
+2026-08-12 10:12:29,579 INFO ipython user.email = 'surya.r@digitalistech.com'
+2026-08-12 10:12:29,579 INFO ipython user.first_name = 'Surya'
+2026-08-12 10:12:29,579 INFO ipython user.enabled = 1
+2026-08-12 10:12:29,579 INFO ipython user.append("roles", {"role": "System Manager"})
+2026-08-12 10:12:29,579 INFO ipython user.insert()
+2026-08-12 10:12:29,579 INFO ipython admin_doc = frappe.get_doc('User','Administrator')
+2026-08-12 10:12:29,579 INFO ipython admin_doc.append('roles',{'role':'System Manager'})
+2026-08-12 10:12:29,579 INFO ipython admin_doc.save()
+2026-08-12 10:12:29,579 INFO ipython === session end ===
+2026-08-12 10:19:44,554 INFO ipython === bench console session ===
+2026-08-12 10:19:44,554 INFO ipython user = frappe.get_doc("User", "surya.r@digitalistech.com")
+2026-08-12 10:19:44,554 INFO ipython === session end ===
