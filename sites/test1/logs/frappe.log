@@ -87,3 +87,69 @@ Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepare
 2026-08-11 12:15:46,593 ERROR frappe Error while inserting deferred Error Log record: Error Log co9hllol0j: 'Title' ((1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Member\nFROM `tabGym member`' at line 1")) will get truncated, as max characters allowed is 140
 Site: test1
 Form Dict: {}
+2026-08-17 12:03:55,967 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 12:04:02,802 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 12:04:59,435 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 12:06:32,029 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:47:17,355 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:47:35,717 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:49:11,596 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:49:21,046 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:50:18,958 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:50:35,499 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:51:10,756 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:51:42,917 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:53:36,373 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"member_name":"de"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:54:31,378 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"member_name":"de"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:54:41,731 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:55:30,709 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:57:36,562 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:57:59,206 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 17:59:03,509 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-17 18:00:30,402 ERROR frappe Error while inserting deferred Error Log record: Error Log t80t6m7f0e: 'Title' ((1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Member is lable\n\nmember_name is field name\n\nimplement search functionality of...' at line 49")) will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-17 18:00:30,404 ERROR frappe Error while inserting deferred Error Log record: Error Log t80fmpbs3k: 'Title' ((1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Member is lable\n\nmember_name is field name\n\nimplement search functionality of...' at line 49")) will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
+2026-08-17 18:00:30,404 ERROR frappe Error while inserting deferred Error Log record: Error Log t806bh30hb: 'Title' ((1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'update this code \nwhen I apply filter through ui \nthen it will fiter the data' at line 49")) will get truncated, as max characters allowed is 140
+Site: test1
+Form Dict: {}
