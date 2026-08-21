@@ -1,0 +1,4 @@
+_HiStOrY_V2_
+INSERT\040INTO\040`tabHas\040Role`\040(name,\040parent,\040parenttype,\040parentfield,\040role)
+VALUES\040(UUID(),\040'Administrator',\040'User',\040'roles',\040'System\040Manager');
+INSERT\040INTO\040`tabHas\040Role`\040(name,\040parent,\040parenttype,\040parentfield,\040role)\040VALUES\040(UUID(),\040'Administrator',\040'User',\040'roles',\040'System\040Manager');

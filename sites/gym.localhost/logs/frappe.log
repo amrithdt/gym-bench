@@ -1,0 +1,18 @@
+2026-08-19 17:30:41,842 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-19 17:30:47,946 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{"trainer":"GT-003"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-19 17:30:52,615 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{"trainer":"GT-003","gym_member":"GM-0006"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-19 17:31:01,201 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{"gym_member":"GM-0006"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-19 17:31:30,464 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{"trainer":"GT-003","gym_member":"GM-0006"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-19 17:33:32,916 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}

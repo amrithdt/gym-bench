@@ -1,6 +1,7 @@
 {
  "background_workers": 1,
  "default_site": "test1",
+ "developer_mode": 1,
  "file_watcher_port": 6788,
  "frappe_user": "amritbharti",
  "gunicorn_workers": 25,
@@ -12,6 +13,7 @@
  "restart_supervisor_on_update": false,
  "restart_systemd_on_update": false,
  "serve_default_site": true,
+ "server_script_enabled": true,
  "shallow_clone": true,
  "socketio_port": 9001,
  "use_redis_auth": false,
