@@ -138,3 +138,176 @@ print("Roles:", [r.role for r in user.roles])
 2026-08-12 10:19:44,554 INFO ipython === bench console session ===
 2026-08-12 10:19:44,554 INFO ipython user = frappe.get_doc("User", "surya.r@digitalistech.com")
 2026-08-12 10:19:44,554 INFO ipython === session end ===
+2026-08-18 15:37:50,407 INFO ipython === bench console session ===
+2026-08-18 15:37:50,412 INFO ipython frappe.db.exists("DocType","Gym Membership Tyepe")
+2026-08-18 15:37:50,412 INFO ipython === session end ===
+2026-08-18 15:47:02,035 INFO ipython === bench console session ===
+2026-08-18 15:47:02,035 INFO ipython doc = frappe.get_doc("DocType", "Gym Membership Type")
+print(doc.custom)
+print(doc.module)
+2026-08-18 15:47:02,035 INFO ipython bench --site test1 list-apps
+2026-08-18 15:47:02,035 INFO ipython bench --site test1 list-apps
+2026-08-18 15:47:02,035 INFO ipython bench --site test1 console
+2026-08-18 15:47:02,035 INFO ipython === session end ===
+2026-08-18 15:50:17,806 INFO ipython === bench console session ===
+2026-08-18 15:50:17,807 INFO ipython doc = frappe.get_doc("DocType", "Gym Membership Type")
+print("Module:", doc.module)
+print("Custom:", doc.custom)
+2026-08-18 15:50:17,807 INFO ipython frappe.db.sql("SHOW TABLES LIKE 'tabGym Membership Type'")
+2026-08-18 15:50:17,807 INFO ipython === session end ===
+2026-08-18 16:01:58,081 INFO ipython === bench console session ===
+2026-08-18 16:01:58,082 INFO ipython doc = frappe.get_doc("DocType", "Gym Membership Type")
+2026-08-18 16:01:58,082 INFO ipython print(doc.module)
+print(doc.custom)
+2026-08-18 16:01:58,082 INFO ipython bench --site test1 export-fixtures
+2026-08-18 16:01:58,082 INFO ipython === session end ===
+2026-08-18 16:04:00,251 INFO ipython === bench console session ===
+2026-08-18 16:04:00,251 INFO ipython doc = frappe.get_doc("DocType", "Gym Membership Type")
+print(doc.module)
+2026-08-18 16:04:00,252 INFO ipython bench --site test1 console
+2026-08-18 16:04:00,252 INFO ipython doc = frappe.get_doc("DocType", "Gym Membership Type")
+print("module =", doc.module)
+print("custom =", doc.custom)
+print("app =", frappe.get_module_app(doc.module))
+2026-08-18 16:04:00,252 INFO ipython === session end ===
+2026-08-18 16:22:34,740 INFO ipython === bench console session ===
+2026-08-18 16:22:34,740 INFO ipython frappe.db.exists("DocType", "Gym Membership Type")
+2026-08-18 16:22:34,741 INFO ipython === session end ===
+2026-08-18 16:34:29,414 INFO ipython === bench console session ===
+2026-08-18 16:34:29,414 INFO ipython import frappe
+
+doctype = frappe.get_doc({
+    "doctype": "DocType",
+    "name": "Gym Membership Type",
+    "module": "Gym Management",
+    "custom": 0,
+    "fields": [
+        {
+            "fieldname": "plan_name",
+            "label": "Plan Name",
+            "fieldtype": "Data",
+            "reqd": 1
+        },
+        {
+            "fieldname": "duration_days",
+            "label": "Duration Days",
+            "fieldtype": "Int",
+            "reqd": 1
+        },
+        {
+            "fieldname": "price",
+            "label": "Price",
+            "fieldtype": "Currency",
+            "reqd": 1
+        },
+        {
+            "fieldname": "description",
+            "label": "Description",
+            "fieldtype": "Text Editor"
+        }
+    ]
+})
+
+doctype.insert()
+frappe.db.commit()
+
+print("Gym Membership Type created successfully")
+2026-08-18 16:34:29,414 INFO ipython frappe.get_all("Module Def", fields=["name", "app_name"])
+2026-08-18 16:34:29,414 INFO ipython frappe.get_all(
+    "Module Def",
+    filters={"app_name": "gym_management"},
+    fields=["name", "app_name"]
+)
+2026-08-18 16:34:29,414 INFO ipython import frappe
+
+doctype = frappe.get_doc({
+    "doctype": "DocType",
+    "name": "Gym Membership Type",
+    "module": "gym_management",
+    "custom": 0,
+    "autoname": "field:plan_name",
+    "title_field": "plan_name",
+    "fields": [
+        {
+            "fieldname": "plan_name",
+            "label": "Plan Name",
+            "fieldtype": "Data",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "fieldname": "duration_days",
+            "label": "Duration Days",
+            "fieldtype": "Int",
+            "reqd": 1
+        },
+        {
+            "fieldname": "price",
+            "label": "Price",
+            "fieldtype": "Currency",
+            "reqd": 1
+        },
+        {
+            "fieldname": "description",
+            "label": "Description",
+            "fieldtype": "Text Editor"
+        }
+    ]
+})
+
+doctype.insert()
+frappe.db.commit()
+
+print("Gym Membership Type created successfully")
+2026-08-18 16:34:29,415 INFO ipython frappe.db.exists("DocType", "Gym Membership Type")
+2026-08-18 16:34:29,415 INFO ipython frappe.delete_doc("DocType", "Gym Membership Type", force=True)
+frappe.db.commit()
+2026-08-18 16:34:29,415 INFO ipython frappe.db.exists("DocType", "Gym Membership Type")
+2026-08-18 16:34:29,415 INFO ipython frappe.db.sql("SHOW TABLES LIKE 'tabGym Membership Type'")
+2026-08-18 16:34:29,415 INFO ipython import frappe
+
+doctype = frappe.get_doc({
+    "doctype": "DocType",
+    "name": "Gym Membership Type",
+    "module": "gym_management",
+    "custom": 0,
+    "autoname": "field:plan_name",
+    "title_field": "plan_name",
+    "fields": [
+        {
+            "fieldname": "plan_name",
+            "label": "Plan Name",
+            "fieldtype": "Data",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "fieldname": "duration_days",
+            "label": "Duration Days",
+            "fieldtype": "Int",
+            "reqd": 1
+        },
+        {
+            "fieldname": "price",
+            "label": "Price",
+            "fieldtype": "Currency",
+            "reqd": 1
+        },
+        {
+            "fieldname": "description",
+            "label": "Description",
+            "fieldtype": "Text Editor"
+        }
+    ]
+})
+
+doctype.insert()
+frappe.db.commit()
+
+print("Gym Membership Type created successfully")
+2026-08-18 16:34:29,415 INFO ipython === session end ===
+2026-08-19 13:31:19,917 INFO ipython === bench console session ===
+2026-08-19 13:31:19,917 INFO ipython frappe.get_roles("Administrator")
+2026-08-19 13:31:19,917 INFO ipython frappe.get_doc("User", "Administrator").add_roles("System Manager")
+2026-08-19 13:31:19,917 INFO ipython frappe.db.commit()
+2026-08-19 13:31:19,917 INFO ipython === session end ===
