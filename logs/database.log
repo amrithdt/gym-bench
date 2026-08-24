@@ -1854,3 +1854,25 @@ alter table `tabExcercise Done` add column if not exists parentfield varchar(140
 ALTER TABLE `tabExcercise Done` ADD COLUMN `date` date
 2026-08-21 10:47:06,140 WARNING database DDL Query made to DB:
 ALTER TABLE `tabGym class booking` MODIFY `class_time` varchar(140)
+2026-08-21 17:09:11,832 WARNING database DDL Query made to DB:
+create table `tabmarkdown editor` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-08-24 10:45:56,104 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym Membership` ADD COLUMN `amended_from` varchar(140)
+2026-08-24 10:45:56,146 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym Membership` ADD INDEX `amended_from_index`(`amended_from`)

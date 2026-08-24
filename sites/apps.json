@@ -27,5 +27,15 @@
         "required": [],
         "idx": 3,
         "version": "15.119.3"
+    },
+    "better_markdown": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "728fe0d8dd16c222b1f745c5c10529d45137d070",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "0.0.1"
     }
 }
