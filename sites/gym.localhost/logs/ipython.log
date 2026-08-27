@@ -1,0 +1,4 @@
+2026-08-27 14:44:13,010 INFO ipython === bench console session ===
+2026-08-27 14:44:13,010 INFO ipython frappe.delete_doc("DocType", "Gym Workout Plan", force=True)
+2026-08-27 14:44:13,010 INFO ipython frappe.db.commit()
+2026-08-27 14:44:13,010 INFO ipython === session end ===

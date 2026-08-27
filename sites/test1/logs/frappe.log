@@ -264,3 +264,33 @@ Form Dict: {'doc': '{"name":"Gym Trainer","creation":"2026-08-03 14:28:32.100209
 2026-08-24 10:26:51,995 ERROR frappe New Exception collected in error log
 Site: test1
 Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-24 14:31:04,225 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-24 14:31:13,201 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-15"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:44:19,182 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:44:24,973 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-15"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:59:10,537 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:59:17,695 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-16"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:59:50,259 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 13:02:50,528 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-08-03"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:27:33,928 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:27:42,916 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-23"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}

@@ -1,6 +1,6 @@
 {
  "background_workers": 1,
- "default_site": "test1",
+ "default_site": "gym.localhost",
  "developer_mode": 1,
  "file_watcher_port": 6788,
  "frappe_user": "amritbharti",

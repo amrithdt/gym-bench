@@ -1,5 +1,10 @@
 [
-    "tabSingles",
-    "tabInstalled",
-    "tabInstalled Application"
+    "tabDocField",
+    "tabDocType",
+    "tabDocPerm",
+    "tabDocType Link",
+    "tabTag Link",
+    "tabTag",
+    "tabDocType State",
+    "tabDocType Action"
 ]

@@ -282,3 +282,72 @@ Form Dict: {'doc': '{"name":"Gym Trainer","creation":"2026-08-03 14:28:32.100209
 2026-08-24 10:26:51,995 ERROR frappe New Exception collected in error log
 Site: test1
 Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-24 14:31:04,225 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-24 14:31:13,201 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-15"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-25 11:50:20,663 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'doctype': 'Gym Membership Type', 'filters': 'GMT-011', 'cmd': 'frappe.client.get_value'}
+2026-08-26 12:44:19,182 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:44:24,973 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-15"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:48:35,879 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-26 12:48:42,449 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-26 12:59:10,537 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:59:17,695 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-16"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 12:59:50,259 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 13:02:50,528 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-08-03"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 13:08:09,418 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-26 13:11:50,912 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-26 15:10:33,950 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:11:03,819 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:11:26,021 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:27:33,928 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:27:42,916 ERROR frappe New Exception collected in error log
+Site: test1
+Form Dict: {'report_name': 'Gym Member Report', 'filters': '{"start_date":"2026-07-23"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:54:49,129 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:55:16,217 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 15:55:34,145 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'report_name': 'Gym Management Report', 'filters': '{}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2026-08-26 16:49:01,302 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'doctype': 'Gym workout plan', 'with_parent': '1', 'cached_timestamp': '2026-08-26 16:09:26.009352', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2026-08-26 17:00:16,802 ERROR frappe Error while inserting deferred Error Log record: Error Log 3mopv6c4t3: 'Title' ([Errno 2] No such file or directory: '/home/amritbharti/Amrit/gym-bench/apps/gym_management/gym_management/gym_management/doctype/gym_workout_plan') will get truncated, as max characters allowed is 140
+Site: gym.localhost
+Form Dict: {}
