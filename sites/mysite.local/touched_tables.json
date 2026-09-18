@@ -1,5 +1,21 @@
 [
+    "tabDocField",
+    "tabModule",
+    "tabWorkspace Number Card",
+    "tabHas",
+    "tabWorkspace Link",
+    "tabTag",
+    "tabDocType",
+    "tabSingles",
+    "tabWorkspace Shortcut",
+    "tabModule Def",
+    "tabTag Link",
+    "tabWorkspace",
     "tabInstalled Application",
+    "tabDocPerm",
+    "tabHas Role",
+    "tabWorkspace Quick List",
     "tabInstalled",
-    "tabSingles"
+    "tabWorkspace Chart",
+    "tabWorkspace Custom Block"
 ]

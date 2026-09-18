@@ -819,3 +819,301 @@
 2026-08-27 14:43:28,364 INFO /usr/local/bin/bench --site gym.localhost console
 2026-08-27 14:44:24,018 INFO /usr/local/bin/bench --site gym.local migrate
 2026-08-27 14:44:42,930 INFO /usr/local/bin/bench --site gym.localhost migrate
+2026-08-27 16:18:03,025 INFO /usr/local/bin/bench start
+2026-08-27 16:18:03,223 INFO /usr/local/bin/bench worker
+2026-08-27 16:18:03,224 INFO /usr/local/bin/bench serve --port 8001
+2026-08-27 16:18:03,255 INFO /usr/local/bin/bench watch
+2026-08-27 16:18:03,256 INFO /usr/local/bin/bench schedule
+2026-08-27 16:18:03,256 INFO /usr/local/bin/bench socketio
+2026-08-27 16:26:29,086 INFO /usr/local/bin/bench use test1
+2026-08-27 16:26:34,854 INFO /usr/local/bin/bench start
+2026-08-27 16:26:34,989 INFO /usr/local/bin/bench watch
+2026-08-27 16:26:35,006 INFO /usr/local/bin/bench socketio
+2026-08-27 16:26:35,006 INFO /usr/local/bin/bench schedule
+2026-08-27 16:26:35,020 INFO /usr/local/bin/bench serve --port 8001
+2026-08-27 16:26:35,022 INFO /usr/local/bin/bench worker
+2026-08-27 16:29:47,225 INFO /usr/local/bin/bench use gym.local
+2026-08-27 16:29:51,377 INFO /usr/local/bin/bench use gym.localhost
+2026-08-27 16:29:56,293 INFO /usr/local/bin/bench start
+2026-08-27 16:29:56,426 INFO /usr/local/bin/bench schedule
+2026-08-27 16:29:56,434 INFO /usr/local/bin/bench watch
+2026-08-27 16:29:56,447 INFO /usr/local/bin/bench worker
+2026-08-27 16:29:56,459 INFO /usr/local/bin/bench socketio
+2026-08-27 16:29:56,459 INFO /usr/local/bin/bench serve --port 8001
+2026-08-27 17:22:49,827 INFO /usr/local/bin/bench --site gym.localhost set-config home_page hello
+2026-08-27 17:23:07,373 INFO /usr/local/bin/bench --site gym.localhost clear-cache
+2026-08-27 17:23:24,592 INFO /usr/local/bin/bench restart
+2026-08-27 18:00:01,589 INFO /usr/local/bin/bench --verbose --site all backup
+2026-08-31 09:59:06,981 INFO /usr/local/bin/bench start
+2026-08-31 09:59:07,146 INFO /usr/local/bin/bench schedule
+2026-08-31 09:59:07,153 INFO /usr/local/bin/bench socketio
+2026-08-31 09:59:07,170 INFO /usr/local/bin/bench watch
+2026-08-31 09:59:07,174 INFO /usr/local/bin/bench serve --port 8001
+2026-08-31 09:59:07,184 INFO /usr/local/bin/bench worker
+2026-08-31 12:00:01,498 INFO /usr/local/bin/bench --verbose --site all backup
+2026-08-31 18:00:02,019 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-01 09:56:32,951 INFO /usr/local/bin/bench start
+2026-09-01 09:56:33,124 INFO /usr/local/bin/bench socketio
+2026-09-01 09:56:33,128 INFO /usr/local/bin/bench serve --port 8001
+2026-09-01 09:56:33,147 INFO /usr/local/bin/bench watch
+2026-09-01 09:56:33,150 INFO /usr/local/bin/bench schedule
+2026-09-01 09:56:33,154 INFO /usr/local/bin/bench worker
+2026-09-01 12:00:01,594 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-01 18:00:01,566 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-02 09:51:25,484 INFO /usr/local/bin/bench start
+2026-09-02 09:51:25,646 INFO /usr/local/bin/bench serve --port 8001
+2026-09-02 09:51:25,672 INFO /usr/local/bin/bench socketio
+2026-09-02 09:51:25,674 INFO /usr/local/bin/bench watch
+2026-09-02 09:51:25,682 INFO /usr/local/bin/bench schedule
+2026-09-02 09:51:25,682 INFO /usr/local/bin/bench worker
+2026-09-02 12:00:02,004 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-02 18:00:01,170 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-03 09:57:54,446 INFO /usr/local/bin/bench start
+2026-09-03 09:58:20,065 INFO /usr/local/bin/bench start
+2026-09-03 09:59:40,112 INFO /usr/local/bin/bench start
+2026-09-03 09:59:40,293 INFO /usr/local/bin/bench schedule
+2026-09-03 09:59:40,302 INFO /usr/local/bin/bench worker
+2026-09-03 09:59:40,319 INFO /usr/local/bin/bench socketio
+2026-09-03 09:59:40,319 INFO /usr/local/bin/bench watch
+2026-09-03 09:59:40,327 INFO /usr/local/bin/bench serve --port 8001
+2026-09-03 12:00:01,549 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-03 18:00:01,599 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-05 10:15:21,471 INFO /usr/local/bin/bench start
+2026-09-05 10:15:21,659 INFO /usr/local/bin/bench serve --port 8001
+2026-09-05 10:15:21,670 INFO /usr/local/bin/bench worker
+2026-09-05 10:15:21,685 INFO /usr/local/bin/bench socketio
+2026-09-05 10:15:21,691 INFO /usr/local/bin/bench schedule
+2026-09-05 10:15:21,691 INFO /usr/local/bin/bench watch
+2026-09-05 12:00:01,914 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-05 16:30:59,525 INFO /usr/local/bin/bench start
+2026-09-05 16:30:59,691 INFO /usr/local/bin/bench serve --port 8001
+2026-09-05 16:30:59,702 INFO /usr/local/bin/bench watch
+2026-09-05 16:30:59,711 INFO /usr/local/bin/bench schedule
+2026-09-05 16:30:59,728 INFO /usr/local/bin/bench socketio
+2026-09-05 16:30:59,729 INFO /usr/local/bin/bench worker
+2026-09-05 18:00:01,724 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-08 10:07:58,195 INFO /usr/local/bin/bench start
+2026-09-08 10:07:58,398 INFO /usr/local/bin/bench socketio
+2026-09-08 10:07:58,404 INFO /usr/local/bin/bench watch
+2026-09-08 10:07:58,415 INFO /usr/local/bin/bench serve --port 8001
+2026-09-08 10:07:58,419 INFO /usr/local/bin/bench schedule
+2026-09-08 10:07:58,419 INFO /usr/local/bin/bench worker
+2026-09-08 10:31:05,000 INFO /usr/local/bin/bench start
+2026-09-08 10:31:05,132 INFO /usr/local/bin/bench worker
+2026-09-08 10:31:05,138 INFO /usr/local/bin/bench serve --port 8001
+2026-09-08 10:31:05,155 INFO /usr/local/bin/bench socketio
+2026-09-08 10:31:05,167 INFO /usr/local/bin/bench watch
+2026-09-08 10:31:05,168 INFO /usr/local/bin/bench schedule
+2026-09-08 10:41:20,499 INFO /usr/local/bin/bench restart
+2026-09-08 10:41:24,786 INFO /usr/local/bin/bench start
+2026-09-08 10:41:24,919 INFO /usr/local/bin/bench worker
+2026-09-08 10:41:24,919 INFO /usr/local/bin/bench watch
+2026-09-08 10:41:24,943 INFO /usr/local/bin/bench socketio
+2026-09-08 10:41:24,952 INFO /usr/local/bin/bench schedule
+2026-09-08 10:41:24,952 INFO /usr/local/bin/bench serve --port 8001
+2026-09-08 10:51:56,262 INFO /usr/local/bin/bench start
+2026-09-08 10:51:56,399 INFO /usr/local/bin/bench socketio
+2026-09-08 10:51:56,401 INFO /usr/local/bin/bench schedule
+2026-09-08 10:51:56,427 INFO /usr/local/bin/bench serve --port 8001
+2026-09-08 10:51:56,428 INFO /usr/local/bin/bench watch
+2026-09-08 10:51:56,432 INFO /usr/local/bin/bench worker
+2026-09-08 10:52:58,683 INFO /usr/local/bin/bench start
+2026-09-08 10:52:58,825 INFO /usr/local/bin/bench worker
+2026-09-08 10:52:58,825 INFO /usr/local/bin/bench schedule
+2026-09-08 10:52:58,841 INFO /usr/local/bin/bench serve --port 8001
+2026-09-08 10:52:58,842 INFO /usr/local/bin/bench watch
+2026-09-08 10:52:58,844 INFO /usr/local/bin/bench socketio
+2026-09-08 10:59:06,180 INFO /usr/local/bin/bench start
+2026-09-08 10:59:06,316 INFO /usr/local/bin/bench serve --port 8001
+2026-09-08 10:59:06,321 INFO /usr/local/bin/bench schedule
+2026-09-08 10:59:06,340 INFO /usr/local/bin/bench watch
+2026-09-08 10:59:06,349 INFO /usr/local/bin/bench worker
+2026-09-08 10:59:06,349 INFO /usr/local/bin/bench socketio
+2026-09-08 12:00:01,645 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-09 10:49:10,488 INFO /usr/local/bin/bench start
+2026-09-09 10:49:10,658 INFO /usr/local/bin/bench schedule
+2026-09-09 10:49:10,663 INFO /usr/local/bin/bench serve --port 8001
+2026-09-09 10:49:10,676 INFO /usr/local/bin/bench socketio
+2026-09-09 10:49:10,689 INFO /usr/local/bin/bench watch
+2026-09-09 10:49:10,690 INFO /usr/local/bin/bench worker
+2026-09-09 12:00:01,336 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-09 12:52:24,634 INFO /usr/local/bin/bench start
+2026-09-09 12:52:24,811 INFO /usr/local/bin/bench socketio
+2026-09-09 12:52:24,814 INFO /usr/local/bin/bench watch
+2026-09-09 12:52:24,834 INFO /usr/local/bin/bench worker
+2026-09-09 12:52:24,836 INFO /usr/local/bin/bench serve --port 8001
+2026-09-09 12:52:24,844 INFO /usr/local/bin/bench schedule
+2026-09-10 14:46:50,564 INFO /usr/local/bin/bench start
+2026-09-10 14:46:50,754 INFO /usr/local/bin/bench schedule
+2026-09-10 14:46:50,767 INFO /usr/local/bin/bench worker
+2026-09-10 14:46:50,788 INFO /usr/local/bin/bench watch
+2026-09-10 14:46:50,788 INFO /usr/local/bin/bench serve --port 8001
+2026-09-10 14:46:50,789 INFO /usr/local/bin/bench socketio
+2026-09-10 15:18:10,778 INFO /usr/local/bin/bench set-config -g server_script_enabled true
+2026-09-10 18:00:01,273 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-11 10:03:35,639 INFO /usr/local/bin/bench start
+2026-09-11 10:03:35,834 INFO /usr/local/bin/bench worker
+2026-09-11 10:03:35,835 INFO /usr/local/bin/bench socketio
+2026-09-11 10:03:35,866 INFO /usr/local/bin/bench schedule
+2026-09-11 10:03:35,867 INFO /usr/local/bin/bench serve --port 8001
+2026-09-11 10:03:35,870 INFO /usr/local/bin/bench watch
+2026-09-11 10:09:07,722 INFO /usr/local/bin/bench --site gym.localhost migrate
+2026-09-11 12:00:01,667 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-11 18:00:01,649 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-12 10:06:19,306 INFO /usr/local/bin/bench start
+2026-09-12 10:06:19,539 INFO /usr/local/bin/bench worker
+2026-09-12 10:06:19,543 INFO /usr/local/bin/bench socketio
+2026-09-12 10:06:19,566 INFO /usr/local/bin/bench watch
+2026-09-12 10:06:19,571 INFO /usr/local/bin/bench schedule
+2026-09-12 10:06:19,573 INFO /usr/local/bin/bench serve --port 8001
+2026-09-12 11:25:53,962 INFO /usr/local/bin/bench restart
+2026-09-12 12:00:01,195 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-14 10:40:28,809 INFO /usr/local/bin/bench start
+2026-09-14 10:40:28,977 INFO /usr/local/bin/bench serve --port 8001
+2026-09-14 10:40:28,979 INFO /usr/local/bin/bench schedule
+2026-09-14 10:40:28,991 INFO /usr/local/bin/bench worker
+2026-09-14 10:40:29,006 INFO /usr/local/bin/bench socketio
+2026-09-14 10:40:29,006 INFO /usr/local/bin/bench watch
+2026-09-14 10:46:07,683 INFO /usr/local/bin/bench migrate
+2026-09-14 11:44:52,568 INFO /usr/local/bin/bench migrate
+2026-09-14 11:48:14,682 INFO /usr/local/bin/bench restart
+2026-09-14 11:48:19,541 INFO /usr/local/bin/bench start
+2026-09-14 11:48:19,675 INFO /usr/local/bin/bench watch
+2026-09-14 11:48:19,682 INFO /usr/local/bin/bench schedule
+2026-09-14 11:48:19,710 INFO /usr/local/bin/bench serve --port 8001
+2026-09-14 11:48:19,710 INFO /usr/local/bin/bench worker
+2026-09-14 11:48:19,710 INFO /usr/local/bin/bench socketio
+2026-09-14 11:51:06,131 INFO /usr/local/bin/bench start
+2026-09-14 11:51:06,267 INFO /usr/local/bin/bench serve --port 8001
+2026-09-14 11:51:06,273 INFO /usr/local/bin/bench socketio
+2026-09-14 11:51:06,276 INFO /usr/local/bin/bench worker
+2026-09-14 11:51:06,295 INFO /usr/local/bin/bench watch
+2026-09-14 11:51:06,296 INFO /usr/local/bin/bench schedule
+2026-09-14 12:00:01,157 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-14 12:59:46,078 INFO /usr/local/bin/bench start
+2026-09-14 12:59:46,216 INFO /usr/local/bin/bench socketio
+2026-09-14 12:59:46,224 INFO /usr/local/bin/bench serve --port 8001
+2026-09-14 12:59:46,226 INFO /usr/local/bin/bench schedule
+2026-09-14 12:59:46,237 INFO /usr/local/bin/bench watch
+2026-09-14 12:59:46,244 INFO /usr/local/bin/bench worker
+2026-09-14 16:06:31,235 INFO /usr/local/bin/bench clear-cache
+2026-09-14 18:00:01,252 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-15 12:42:39,913 INFO /usr/local/bin/bench start
+2026-09-15 12:42:40,085 INFO /usr/local/bin/bench serve --port 8001
+2026-09-15 12:42:40,089 INFO /usr/local/bin/bench worker
+2026-09-15 12:42:40,102 INFO /usr/local/bin/bench socketio
+2026-09-15 12:42:40,111 INFO /usr/local/bin/bench watch
+2026-09-15 12:42:40,115 INFO /usr/local/bin/bench schedule
+2026-09-15 16:54:31,980 INFO /usr/local/bin/bench migrate
+2026-09-16 09:51:50,664 INFO /usr/local/bin/bench start
+2026-09-16 09:51:50,851 INFO /usr/local/bin/bench socketio
+2026-09-16 09:51:50,851 INFO /usr/local/bin/bench schedule
+2026-09-16 09:51:50,868 INFO /usr/local/bin/bench worker
+2026-09-16 09:51:50,870 INFO /usr/local/bin/bench watch
+2026-09-16 09:51:50,873 INFO /usr/local/bin/bench serve --port 8001
+2026-09-16 10:09:46,835 INFO /usr/local/bin/bench migrate
+2026-09-16 10:29:30,259 INFO /usr/local/bin/bench migrate
+2026-09-16 10:50:10,266 INFO /usr/local/bin/bench build --app gym_management
+2026-09-16 11:11:59,969 INFO /usr/local/bin/bench restart
+2026-09-16 11:15:44,565 INFO /usr/local/bin/bench start
+2026-09-16 11:15:44,735 INFO /usr/local/bin/bench worker
+2026-09-16 11:15:44,737 INFO /usr/local/bin/bench serve --port 8001
+2026-09-16 11:15:44,745 INFO /usr/local/bin/bench watch
+2026-09-16 11:15:44,753 INFO /usr/local/bin/bench schedule
+2026-09-16 11:15:44,753 INFO /usr/local/bin/bench socketio
+2026-09-16 11:27:42,314 INFO /usr/local/bin/bench migrate
+2026-09-16 11:30:13,834 INFO /usr/local/bin/bench --site gym.localhost migrate
+2026-09-16 11:54:49,795 INFO /usr/local/bin/bench start
+2026-09-16 11:54:49,978 INFO /usr/local/bin/bench socketio
+2026-09-16 11:54:49,999 INFO /usr/local/bin/bench schedule
+2026-09-16 11:54:50,001 INFO /usr/local/bin/bench worker
+2026-09-16 11:54:50,006 INFO /usr/local/bin/bench serve --port 8001
+2026-09-16 11:54:50,006 INFO /usr/local/bin/bench watch
+2026-09-16 12:00:01,184 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-16 13:05:45,590 INFO /usr/local/bin/bench use
+2026-09-16 13:06:06,794 INFO /usr/local/bin/bench use
+2026-09-16 13:06:09,032 INFO /usr/local/bin/bench use
+2026-09-16 13:06:55,461 INFO /usr/local/bin/bench use gym.localhost
+2026-09-16 13:07:02,480 INFO /usr/local/bin/bench migrate
+2026-09-16 13:08:55,964 INFO /usr/local/bin/bench use mysite.local
+2026-09-16 13:09:03,635 INFO /usr/local/bin/bench migrate
+2026-09-16 13:12:45,697 INFO /usr/local/bin/bench use gym.localhost
+2026-09-16 13:12:54,993 INFO /usr/local/bin/bench migrate
+2026-09-16 13:30:09,491 INFO /usr/local/bin/bench --site gym.localhost console
+2026-09-16 13:32:11,073 INFO /usr/local/bin/bench --site gym.localhost clear-cache
+2026-09-16 14:40:16,967 INFO /usr/local/bin/bench --site gym.localhost console
+2026-09-16 14:41:50,310 INFO /usr/local/bin/bench start
+2026-09-16 14:41:50,444 INFO /usr/local/bin/bench worker
+2026-09-16 14:41:50,447 INFO /usr/local/bin/bench schedule
+2026-09-16 14:41:50,466 INFO /usr/local/bin/bench serve --port 8001
+2026-09-16 14:41:50,468 INFO /usr/local/bin/bench watch
+2026-09-16 14:41:50,475 INFO /usr/local/bin/bench socketio
+2026-09-16 14:49:29,641 INFO /usr/local/bin/bench --site gym.localhost console
+2026-09-16 14:51:22,884 INFO /usr/local/bin/bench --site gym.localhost clear-cache
+2026-09-16 14:52:03,210 INFO /usr/local/bin/bench --site gym.localhost console
+2026-09-16 14:55:18,295 INFO /usr/local/bin/bench --site gym.localhost clear-cache
+2026-09-16 14:55:27,544 INFO /usr/local/bin/bench --site gym.localhost clear-website-cache
+2026-09-16 14:55:37,333 INFO /usr/local/bin/bench restart
+2026-09-16 14:55:52,938 INFO /usr/local/bin/bench --site gym.localhost console
+2026-09-16 15:27:25,344 INFO /usr/local/bin/bench migrate
+2026-09-16 15:29:57,583 INFO /usr/local/bin/bench --site gym.localhost clear-cache
+2026-09-16 15:30:13,975 INFO /usr/local/bin/bench --site gym.localhost migrate
+2026-09-16 18:00:01,692 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-17 10:06:50,290 INFO /usr/local/bin/bench start
+2026-09-17 10:06:50,457 INFO /usr/local/bin/bench worker
+2026-09-17 10:06:50,465 INFO /usr/local/bin/bench schedule
+2026-09-17 10:06:50,481 INFO /usr/local/bin/bench socketio
+2026-09-17 10:06:50,488 INFO /usr/local/bin/bench serve --port 8001
+2026-09-17 10:06:50,488 INFO /usr/local/bin/bench watch
+2026-09-17 10:51:53,809 INFO /usr/local/bin/bench migrate
+2026-09-17 12:00:01,331 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-17 12:41:58,460 INFO /usr/local/bin/bench start
+2026-09-17 12:41:58,660 INFO /usr/local/bin/bench socketio
+2026-09-17 12:41:58,663 INFO /usr/local/bin/bench worker
+2026-09-17 12:41:58,686 INFO /usr/local/bin/bench watch
+2026-09-17 12:41:58,692 INFO /usr/local/bin/bench serve --port 8001
+2026-09-17 12:41:58,692 INFO /usr/local/bin/bench schedule
+2026-09-17 15:25:34,210 INFO /usr/local/bin/bench --site gym.localhost mariadb
+2026-09-17 16:10:34,134 INFO /usr/local/bin/bench --site gym.localhost mariadb
+2026-09-17 18:00:02,065 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-18 10:18:15,240 INFO /usr/local/bin/bench start
+2026-09-18 10:18:15,400 INFO /usr/local/bin/bench watch
+2026-09-18 10:18:15,405 INFO /usr/local/bin/bench serve --port 8001
+2026-09-18 10:18:15,431 INFO /usr/local/bin/bench socketio
+2026-09-18 10:18:15,432 INFO /usr/local/bin/bench worker
+2026-09-18 10:18:15,432 INFO /usr/local/bin/bench schedule
+2026-09-18 10:22:03,867 INFO /usr/local/bin/bench --site gym.localhost mariadb
+2026-09-18 10:23:56,439 INFO /usr/local/bin/bench --site gym.localhost mariadb
+2026-09-18 10:33:28,926 INFO /usr/local/bin/bench --site gym.localhost mariadb
+2026-09-18 12:00:01,973 INFO /usr/local/bin/bench --verbose --site all backup
+2026-09-18 13:18:03,769 INFO /usr/local/bin/bench --site gym.localhost migrate
+2026-09-18 13:18:34,748 INFO /usr/local/bin/bench restart
+2026-09-18 14:32:24,304 INFO /usr/local/bin/bench start
+2026-09-18 14:32:24,441 INFO /usr/local/bin/bench schedule
+2026-09-18 14:32:24,448 INFO /usr/local/bin/bench socketio
+2026-09-18 14:32:24,464 INFO /usr/local/bin/bench watch
+2026-09-18 14:32:24,470 INFO /usr/local/bin/bench serve --port 8001
+2026-09-18 14:32:24,472 INFO /usr/local/bin/bench worker
+2026-09-18 14:50:13,956 INFO /usr/local/bin/bench restart
+2026-09-18 14:50:21,648 INFO /usr/local/bin/bench start
+2026-09-18 14:50:21,782 INFO /usr/local/bin/bench worker
+2026-09-18 14:50:21,789 INFO /usr/local/bin/bench watch
+2026-09-18 14:50:21,803 INFO /usr/local/bin/bench schedule
+2026-09-18 14:50:21,814 INFO /usr/local/bin/bench socketio
+2026-09-18 14:50:21,815 INFO /usr/local/bin/bench serve --port 8001
+2026-09-18 15:07:59,001 INFO /usr/local/bin/bench start
+2026-09-18 15:07:59,134 INFO /usr/local/bin/bench serve --port 8001
+2026-09-18 15:07:59,142 INFO /usr/local/bin/bench watch
+2026-09-18 15:07:59,160 INFO /usr/local/bin/bench socketio
+2026-09-18 15:07:59,160 INFO /usr/local/bin/bench schedule
+2026-09-18 15:07:59,169 INFO /usr/local/bin/bench worker
+2026-09-18 15:16:44,346 INFO /usr/local/bin/bench restart
+2026-09-18 15:29:20,451 INFO /usr/local/bin/bench restart
+2026-09-18 15:32:00,424 INFO /usr/local/bin/bench restart
+2026-09-18 15:32:02,230 INFO /usr/local/bin/bench --site gym.localhost migrate
+2026-09-18 15:55:55,391 INFO /usr/local/bin/bench start
+2026-09-18 15:55:55,571 INFO /usr/local/bin/bench worker
+2026-09-18 15:55:55,575 INFO /usr/local/bin/bench watch
+2026-09-18 15:55:55,592 INFO /usr/local/bin/bench serve --port 8001
+2026-09-18 15:55:55,603 INFO /usr/local/bin/bench socketio
+2026-09-18 15:55:55,603 INFO /usr/local/bin/bench schedule

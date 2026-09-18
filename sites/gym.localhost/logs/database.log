@@ -2137,3 +2137,215 @@ alter table `tabDocType` add column if not exists migration_hash varchar(140)
 ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
 2026-08-27 14:44:44,810 WARNING database DDL Query made to DB:
 ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-08-31 17:03:17,866 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym Trainer Subscription` MODIFY `amount` varchar(140)
+2026-08-31 17:42:43,721 WARNING database DDL Query made to DB:
+ALTER TABLE `tabGym Trainer Subscription` MODIFY `amount` int(11) not null default 0
+2026-09-05 11:02:12,198 WARNING database DDL Query made to DB:
+create table `tabtasklist` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-09-05 11:05:24,841 WARNING database DDL Query made to DB:
+ALTER TABLE `tabtasklist` ADD COLUMN `name1` varchar(140), ADD COLUMN `email` varchar(140), ADD COLUMN `mobile` varchar(140), ADD COLUMN `address` varchar(140)
+2026-09-09 10:54:12,672 WARNING database DDL Query made to DB:
+create table `tabTOODOO` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-09-09 10:54:37,711 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTOODOO` ADD COLUMN `name1` varchar(140)
+2026-09-11 10:09:08,129 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-11 10:09:08,678 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-11 10:09:09,855 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-14 10:46:08,090 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-14 10:46:08,728 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-14 10:46:09,893 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-14 11:44:52,966 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-14 11:44:53,495 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-14 11:44:54,571 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-15 16:43:10,963 WARNING database DDL Query made to DB:
+create table `tabposts` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-09-15 16:48:14,414 WARNING database DDL Query made to DB:
+ALTER TABLE `tabposts` ADD COLUMN `userid` varchar(140), ADD COLUMN `id` varchar(140), ADD COLUMN `title` varchar(140), ADD COLUMN `body` varchar(140)
+2026-09-15 16:54:32,407 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-15 16:54:33,250 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-15 16:54:34,907 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-16 10:09:47,241 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 10:09:47,901 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-16 10:09:49,229 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-16 10:29:30,661 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 10:29:31,266 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-16 10:29:32,344 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-16 11:27:42,707 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 11:27:43,186 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-16 11:27:43,916 WARNING database DDL Query made to DB:
+ALTER TABLE `tabposts` MODIFY `body` text
+2026-09-16 11:27:44,363 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-16 11:30:14,234 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 11:30:14,747 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-16 11:30:15,705 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-16 13:07:02,913 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 13:07:03,544 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-16 13:12:55,400 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 15:20:06,786 WARNING database DDL Query made to DB:
+ALTER TABLE `tabposts` ADD COLUMN `post_id` int(11) not null default 0, ADD COLUMN `user_id` int(11) not null default 0
+2026-09-16 15:20:06,816 WARNING database DDL Query made to DB:
+ALTER TABLE `tabposts` MODIFY `body` longtext
+2026-09-16 15:27:25,752 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 15:27:27,305 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-16 15:30:14,388 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-16 15:30:14,963 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-16 15:30:15,994 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-17 10:48:48,442 WARNING database DDL Query made to DB:
+create table `tabpostdata` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`amended_from` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index `amended_from`(`amended_from`),
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-09-17 10:49:48,783 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostdata` ADD COLUMN `int` varchar(140), ADD COLUMN `id` int(11) not null default 0, ADD COLUMN `title` varchar(140)
+2026-09-17 10:49:48,815 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostdata` ADD INDEX `int_index`(`int`)
+2026-09-17 10:50:24,945 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostdata` ADD COLUMN `body` varchar(140)
+2026-09-17 10:51:27,778 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostdata` MODIFY `int` int(11) not null default 0
+2026-09-17 10:51:54,251 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-17 10:51:54,965 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-17 10:51:56,584 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-17 11:20:49,568 WARNING database DDL Query made to DB:
+create table `tabpostData` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`amended_from` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index `amended_from`(`amended_from`),
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-09-17 11:22:07,636 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostData` ADD COLUMN `int` varchar(140), ADD COLUMN `id` int(11) not null default 0, ADD COLUMN `title` varchar(140), ADD COLUMN `body` varchar(140)
+2026-09-17 11:22:07,667 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostData` ADD INDEX `int_index`(`int`)
+2026-09-17 11:23:06,428 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostData` ADD COLUMN `user_id` int(11) not null default 0
+2026-09-17 11:23:06,458 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostData` ADD INDEX `user_id_index`(`user_id`)
+2026-09-17 11:32:12,990 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostData` ADD COLUMN `userid` int(11) not null default 0
+2026-09-17 12:19:23,607 WARNING database DDL Query made to DB:
+ALTER TABLE `tabpostData` MODIFY `body` text
+2026-09-18 13:18:04,174 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-18 13:18:04,861 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-18 13:18:06,121 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-09-18 15:32:02,632 WARNING database DDL Query made to DB:
+alter table `tabDocType` add column if not exists migration_hash varchar(140)
+2026-09-18 15:32:03,234 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
+2026-09-18 15:32:04,187 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)

@@ -2,3 +2,156 @@
 2026-08-27 14:44:13,010 INFO ipython frappe.delete_doc("DocType", "Gym Workout Plan", force=True)
 2026-08-27 14:44:13,010 INFO ipython frappe.db.commit()
 2026-08-27 14:44:13,010 INFO ipython === session end ===
+2026-09-16 13:31:53,854 INFO ipython === bench console session ===
+2026-09-16 13:31:53,860 INFO ipython frappe.delete_doc("DocType", "posts", force=True)
+2026-09-16 13:31:53,860 INFO ipython frappe.delete_doc("DocType", "posts", force=True)
+frappe.delete_doc("DocType", "posts", force=True)
+frappe.db.commit()
+2026-09-16 13:31:53,861 INFO ipython === session end ===
+2026-09-16 14:49:25,470 INFO ipython === bench console session ===
+2026-09-16 14:49:25,470 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:49:25,470 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:49:25,470 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:49:25,470 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:49:25,470 INFO ipython bench --site gym.localhost console
+2026-09-16 14:49:25,470 INFO ipython === session end ===
+2026-09-16 14:51:19,625 INFO ipython === bench console session ===
+2026-09-16 14:51:19,626 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:51:19,626 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:51:19,626 INFO ipython frappe.db.exists("DocType", "posts")
+2026-09-16 14:51:19,626 INFO ipython print(doc.custom)
+2026-09-16 14:51:19,626 INFO ipython === session end ===
+2026-09-16 14:55:06,148 INFO ipython === bench console session ===
+2026-09-16 14:55:06,149 INFO ipython print(frappe.db.exists("DocType", "posts"))
+print(frappe.db.exists("DocType", "Posts"))
+2026-09-16 14:55:06,149 INFO ipython === session end ===
+2026-09-16 15:27:19,126 INFO ipython === bench console session ===
+2026-09-16 15:27:19,126 INFO ipython print(frappe.db.exists("DocType", "posts"))
+print(frappe.db.exists("DocType", "Posts"))
+2026-09-16 15:27:19,127 INFO ipython result = frappe.db.sql("""
+    SELECT name, title, content
+    FROM `tabWorkspace`
+    WHERE title = 'Gym Mangement'
+      AND content LIKE '%posts%'
+""", as_dict=True)
+
+print(result)
+2026-09-16 15:27:19,127 INFO ipython print(result[0]["content"])
+2026-09-16 15:27:19,127 INFO ipython import json
+2026-09-16 15:27:19,127 INFO ipython workspace = frappe.get_doc("Workspace", "Gym Mangement")
+
+content = json.loads(workspace.content)
+
+content = [
+    item for item in content
+    if not (
+        item.get("type") == "shortcut"
+        and item.get("data", {}).get("shortcut_name") == "Posts"
+    )
+]
+
+workspace.content = json.dumps(content)
+workspace.save(ignore_permissions=True)
+
+frappe.db.commit()
+2026-09-16 15:27:19,127 INFO ipython print([item for item in json.loads(workspace.content)
+       if item.get("data", {}).get("shortcut_name") == "Posts"])
+2026-09-16 15:27:19,127 INFO ipython bench --site gym.localhost clear-cache
+bench --site gym.localhost clear-website-cache
+bench restart
+2026-09-16 15:27:19,127 INFO ipython bench --site gym.localhost console
+2026-09-16 15:27:19,127 INFO ipython doc = frappe.get_doc("DocType", "posts")
+
+doc.append("fields", {
+    "fieldname": "post_id",
+    "label": "Post ID",
+    "fieldtype": "Int"
+})
+
+doc.append("fields", {
+    "fieldname": "user_id",
+    "label": "User ID",
+    "fieldtype": "Int"
+})
+
+doc.append("fields", {
+    "fieldname": "title",
+    "label": "Title",
+    "fieldtype": "Data"
+})
+
+doc.append("fields", {
+    "fieldname": "body",
+    "label": "Body",
+    "fieldtype": "Long Text"
+})
+
+doc.save()
+frappe.db.commit()
+2026-09-16 15:27:19,127 INFO ipython doc = frappe.get_doc({
+    "doctype": "DocType",
+    "name": "posts",
+    "module": "Gym Management",
+    "custom": 0,
+    "istable": 0,
+    "editable_grid": 1,
+    "fields": [
+        {
+            "fieldname": "post_id",
+            "label": "Post ID",
+            "fieldtype": "Int"
+        },
+        {
+            "fieldname": "user_id",
+            "label": "User ID",
+            "fieldtype": "Int"
+        },
+        {
+            "fieldname": "title",
+            "label": "Title",
+            "fieldtype": "Data"
+        },
+        {
+            "fieldname": "body",
+            "label": "Body",
+            "fieldtype": "Long Text"
+        }
+    ]
+})
+
+doc.insert()
+frappe.db.commit()
+2026-09-16 15:27:19,127 INFO ipython doc = frappe.get_doc({
+    "doctype": "DocType",
+    "name": "posts",
+    "module": "gym_management",
+    "custom": 0,
+    "istable": 0,
+    "editable_grid": 1,
+    "fields": [
+        {
+            "fieldname": "post_id",
+            "label": "Post ID",
+            "fieldtype": "Int"
+        },
+        {
+            "fieldname": "user_id",
+            "label": "User ID",
+            "fieldtype": "Int"
+        },
+        {
+            "fieldname": "title",
+            "label": "Title",
+            "fieldtype": "Data"
+        },
+        {
+            "fieldname": "body",
+            "label": "Body",
+            "fieldtype": "Long Text"
+        }
+    ]
+})
+
+doc.insert()
+frappe.db.commit()
+2026-09-16 15:27:19,127 INFO ipython === session end ===
