@@ -130974,3 +130974,25 @@ Time does not match. Scheduler skipped.
 2026-09-18 17:52:25,025 home-amritbharti-Amrit-gym-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='test1', user='Administrator') (test1::scheduled_job::frappe.email.queue.retry_sending_emails)
 2026-09-18 17:52:25,170 home-amritbharti-Amrit-gym-bench:default: Job OK (test1::scheduled_job::frappe.email.queue.retry_sending_emails)
 2026-09-18 17:52:25,170 Result is kept for 600 seconds
+2026-09-18 17:53:24,220 home-amritbharti-Amrit-gym-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'gym_management.gym_management.doctype.postsetting.postsetting..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='gym.localhost', user='Administrator') (gym.localhost::scheduled_job::gym_management.gym_management.doctype.postsetting.postsetting.fetch_all_posts_scheduled)
+========================================
+POST SCHEDULER STARTED
+========================================
+Schedule Enable: 1
+Schedule Time: 16:32:00
+Current Time: 17:53
+Scheduled Time: 16:32
+Time does not match. Scheduler skipped.
+2026-09-18 17:53:24,340 home-amritbharti-Amrit-gym-bench:default: Job OK (gym.localhost::scheduled_job::gym_management.gym_management.doctype.postsetting.postsetting.fetch_all_posts_scheduled)
+2026-09-18 17:53:24,340 Result is kept for 600 seconds
+2026-09-18 17:54:24,570 home-amritbharti-Amrit-gym-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'gym_management.gym_management.doctype.postsetting.postsetting..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='gym.localhost', user='Administrator') (gym.localhost::scheduled_job::gym_management.gym_management.doctype.postsetting.postsetting.fetch_all_posts_scheduled)
+========================================
+POST SCHEDULER STARTED
+========================================
+Schedule Enable: 1
+Schedule Time: 16:32:00
+Current Time: 17:54
+Scheduled Time: 16:32
+Time does not match. Scheduler skipped.
+2026-09-18 17:54:24,693 home-amritbharti-Amrit-gym-bench:default: Job OK (gym.localhost::scheduled_job::gym_management.gym_management.doctype.postsetting.postsetting.fetch_all_posts_scheduled)
+2026-09-18 17:54:24,693 Result is kept for 600 seconds
