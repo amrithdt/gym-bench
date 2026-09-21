@@ -262,3 +262,39 @@ Form Dict: {'doctype': 'postData', 'fieldname': 'name', 'filters': '{"name":{"id
 2026-09-18 15:32:05,236 ERROR frappe Error while inserting deferred Error Log record: Error Log u94ms5qe36: 'Title' ((1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''id': 2}\n\n\nlimit 1 offset 0' at line 3")) will get truncated, as max characters allowed is 140
 Site: gym.localhost
 Form Dict: {}
+2026-09-21 12:08:26,813 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '96', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 12:08:29,819 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '94', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 12:08:32,757 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '94', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 13:05:50,454 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '97', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 13:06:02,140 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '97', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 13:07:15,348 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '97', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 13:12:10,063 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '97', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 13:32:34,132 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '97', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 13:32:51,265 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '98', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 14:37:09,622 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '1', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 14:37:29,431 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '2', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
+2026-09-21 14:38:46,053 ERROR frappe New Exception collected in error log
+Site: gym.localhost
+Form Dict: {'post_id': '1', 'cmd': 'gym_management.gym_management.doctype.postdata.postdata.get_post'}
